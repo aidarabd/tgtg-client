@@ -1,0 +1,100 @@
+{
+  "@@locale": "ru",
+  "loginTitle": "Вход",
+  "loginSubtitle": "Введите номер телефона — мы отправим SMS с кодом",
+  "phoneLabel": "Номер телефона",
+  "phoneInvalid": "Введите 9 цифр номера",
+  "getCode": "Получить код",
+  "codeTitle": "Код из SMS",
+  "codeSentTo": "Мы отправили код на {phone}",
+  "@codeSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "codeLabel": "Код",
+  "confirm": "Подтвердить",
+  "resendIn": "Отправить снова через {seconds} с",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "resend": "Отправить код ещё раз",
+  "codeResent": "Новый код отправлен",
+  "changePhone": "Изменить номер",
+  "registerTitle": "Регистрация",
+  "registerSubtitle": "Как к вам обращаться?",
+  "existingAccountNote": "Этот номер уже зарегистрирован в другом нашем приложении. Будет использован тот же аккаунт.",
+  "firstName": "Имя",
+  "lastNameOptional": "Фамилия (необязательно)",
+  "lastName": "Фамилия",
+  "emailOptional": "Email (необязательно)",
+  "email": "Email",
+  "phone": "Телефон",
+  "firstNameRequired": "Введите имя",
+  "registerButton": "Зарегистрироваться",
+  "profileTitle": "Профиль",
+  "personalData": "Личные данные",
+  "noName": "Без имени",
+  "logout": "Выйти",
+  "logoutConfirm": "Выйти из аккаунта?",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "saved": "Сохранено",
+  "retry": "Повторить",
+  "delete": "Удалить",
+  "addressesTitle": "Мои адреса",
+  "addressesEmpty": "Адресов пока нет",
+  "addAddress": "Добавить адрес",
+  "editAddress": "Изменить адрес",
+  "addressLine": "Адрес",
+  "addressLineHint": "Улица, дом",
+  "addressRequired": "Введите адрес",
+  "entranceComment": "Подъезд, этаж, квартира, домофон",
+  "customLabel": "Название",
+  "defaultAddress": "Основной",
+  "makeDefault": "Основной адрес",
+  "deleteAddressConfirm": "Удалить этот адрес?",
+  "tabHome": "Главная",
+  "tabOrders": "Заказы",
+  "tabProfile": "Профиль",
+  "hello": "Здравствуйте, {name}!",
+  "@hello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "helloNoName": "Здравствуйте!",
+  "buyerHomeEmpty": "Скоро здесь появятся предложения магазинов рядом с вами.",
+  "courierHomeEmpty": "Здесь появятся заказы на доставку.",
+  "errNetwork": "Нет связи с сервером. Проверьте интернет.",
+  "errInvalidPhone": "Нужен кыргызский мобильный номер, например +996 555 123 456",
+  "errTooManyRequests": "Слишком много запросов кода. Попробуйте позже.",
+  "errTooManyRequestsWait": "Слишком много запросов кода. Попробуйте через {seconds} с.",
+  "@errTooManyRequestsWait": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "errSmsFailed": "Не удалось отправить SMS. Попробуйте позже.",
+  "errInvalidCode": "Неверный код",
+  "errCodeExpired": "Код устарел. Запросите новый.",
+  "errTooManyAttempts": "Слишком много попыток. Запросите новый код.",
+  "errUserBlocked": "Аккаунт заблокирован. Обратитесь в поддержку.",
+  "errAlreadyRegistered": "Вы уже зарегистрированы. Войдите заново.",
+  "errSessionExpired": "Сессия истекла. Войдите снова.",
+  "errInvalidEmail": "Неверный email",
+  "errInvalidName": "Имя слишком длинное",
+  "errInvalidAddress": "Введите адрес (до 512 символов)",
+  "errNotFound": "Не найдено. Возможно, уже удалено.",
+  "errUnknown": "Что-то пошло не так. Попробуйте ещё раз."
+}
